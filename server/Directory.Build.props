@@ -1,0 +1,13 @@
+<Project>
+
+  <!-- Wspólne ustawienia kompilatora dla wszystkich projektów TalentFlow.
+       Pojedyncze .csproj mogą je nadpisać w razie potrzeby. -->
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <!-- TODO(Stage 9 / CI): włączyć TreatWarningsAsErrors=true w pipeline. -->
+  </PropertyGroup>
+
+</Project>

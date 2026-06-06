@@ -1,0 +1,11 @@
+@host = http://localhost:5000
+
+### Health check
+GET {{host}}/health
+
+### Legacy shim (client/useServerStatus) — TODO usunąć po przejściu klienta na /health
+GET {{host}}/api/test
+Accept: application/json
+
+### OpenAPI spec (tylko Development)
+GET {{host}}/openapi/v1.json

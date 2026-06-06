@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+**/.vs/
+_legacy/
+tests/
+**/*.user
+**/appsettings.*.json.user
+.dockerignore
+Dockerfile
+docker-compose.yml
